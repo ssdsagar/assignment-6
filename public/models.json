@@ -1,0 +1,104 @@
+ [
+  {
+    "id": 1,
+    "name": "ChatGPT Pro",
+   "description":
+      "Advanced AI chatbot for coding, writing, research, and productivity tasks.",
+    "price": 20,
+    "period": "month",
+    "taq": "Popular",
+   " taqtype": "premium",
+   "features": [
+      "Code generation",
+      "AI writing assistant",
+      "Image analysis",
+      "Fast responses"
+    ],
+    "icon": "https://cdn-icons-png.flaticon.com/512/4712/4712109.png"
+  },
+  {
+    "id": 2,
+    "name": "Midjourney",
+    "description":
+      "AI image generation tool for creating high-quality digital artwork.",
+   "price": 15,
+    "period": "month",
+   "taq": "Trending",
+    "taqtype": "popular",
+   "features": [
+      "AI art generation",
+      "High-resolution images",
+      "Creative prompts",
+      "Fast rendering"
+    ],
+    "icon": "https://cdn-icons-png.flaticon.com/512/1829/1829586.png"
+  },
+  {
+    "id": 3,
+   "name": "Github copilot",
+    "description":
+      "AI-powered coding assistant that helps developers write code faster.",
+    "price": 10,
+  "period": "month",
+   "taq": "Developer Choice",
+    "taqtype": "success",
+   "features": [
+      "Code suggestions",
+      "Auto completion",
+      "Multi-language support",
+      "VS Code integration"
+    ],
+    "icon": "https://cdn-icons-png.flaticon.com/512/5968/5968866.png"
+  },
+  {
+   "id": 4,
+   "name": "Notion AI",
+    "description":
+      "Smart AI assistant integrated with workspace and note-taking tools.",
+   "price": 12,
+    "period": "month",
+    "taq": "Productivity",
+   "taqtype": "info",
+    "features": [
+      "AI summaries",
+      "Task management",
+      "Content generation",
+      "Team collaboration"
+    ],
+    "icon": "https://cdn-icons-png.flaticon.com/512/5968/5968875.png"
+  },
+  {
+   "id": 5,
+   "name": "Canva AI",
+   "description":
+      "AI-powered design platform for social media, presentations, and branding.",
+   "price": 14,
+  "period": "month",
+   "taq": "Creative",
+    "taqtype": "warning",
+   "features": [
+      "AI templates",
+      "Background remover",
+      "Magic resize",
+      "Text-to-image"
+    ],
+    "icon": "https://cdn-icons-png.flaticon.com/512/5968/5968705.png"
+  },
+  {
+   "id": 6,
+    "name": "Jasper AI",
+    "description":
+      "AI content writing tool for blogs, marketing copy, and social media posts.",
+    "price": 18,
+   "period": "month",
+    "taq": "Best Seller",
+   "taqtype": "danger",
+   "features": [
+      "SEO content writing",
+      "Marketing templates",
+      "AI blog generator",
+      "Brand voice support"
+    ],
+    "icon": "https://cdn-icons-png.flaticon.com/512/3135/3135715.png"
+  }
+]
